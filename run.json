@@ -1,6 +1,7 @@
 {
-  "dev": "mvn validate -P hello",
-  "sit": "mvn validate -P hello",
-  "feature": "mvn validate -P hello",
-  "codereview": "mvn validate -P hello"
+  "express-api-prm-sit-auto-test": "mvn validate -P hello",
+  "dotnet60-auto-prm-qa-auto-test": "mvn validate -P hello",
+  "antora-remote-sit-auto-test": "mvn validate -P hello",
+  "antora-vcluster-sit-auto-test": "mvn validate -P hello",
+  "express-auto-prm-sit-auto-test": "mvn validate -P hello"
 }
